@@ -1,0 +1,22 @@
+{
+  "name": "nginx-practice",
+  "version": "1.0.0",
+  "description": "nginx实战",
+  "type": "module",
+  "scripts": {
+    "prepare": "node ./run-all.js --install",
+    "start": "node ./run-all.js"
+  },
+  "engines": {
+    "node": ">=20.10.0"
+  },
+  "keywords": [
+    "nginx"
+  ],
+  "author": "yxy",
+  "license": "MIT",
+  "devDependencies": {
+    "chalk": "^5.6.2",
+    "ora": "^9.0.0"
+  }
+}
