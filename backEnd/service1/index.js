@@ -27,6 +27,11 @@ app.post("/api/submit", (req, res) => {
 });
 
 const PORT = 4000;
-app.listen(PORT, () =>
-  console.log(`service1 listening on http://localhost:${PORT}`)
-);
+// Export the app for testing. Only start the server when the file is run directly.
+if (require.main === module) {
+  app.listen(PORT, () =>
+    console.log(`service1 listening on http://localhost:${PORT}`)
+  );
+}
+
+module.exports = app;
